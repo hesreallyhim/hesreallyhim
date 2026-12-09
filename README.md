@@ -1,5 +1,5 @@
 <picture>
-  <img src="assets/README-quartet-01.svg" alt="README-quartet-svg">
+  <img src="prod-assets/clock-wall.svg" alt="Animated wall of clocks greeting">
 </picture>
 
 <!-- crossword:start puzzle-id="006" -->
