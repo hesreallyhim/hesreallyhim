@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "puzzleId": "006",
   "publishedAt": "2026-10-15T11:59:55.720Z",
-  "revision": 24,
+  "revision": 25,
   "revealedCells": {
     "r3c1": "R",
     "r3c2": "O",
@@ -75,7 +75,8 @@
     "r5c6": "S",
     "r7c6": "B",
     "r7c4": "D",
-    "r8c4": "F"
+    "r8c4": "F",
+    "r5c8": "A"
   },
   "moves": [
     {
@@ -340,6 +341,17 @@
       "submittedAt": "2026-12-08T18:21:31Z",
       "attribution": {
         "userId": 169876770
+      }
+    },
+    {
+      "issueNumber": 173,
+      "clueId": "A17",
+      "guess": "SEA",
+      "previousRevision": 24,
+      "revision": 25,
+      "submittedAt": "2026-12-09T21:43:04Z",
+      "attribution": {
+        "userId": 172150522
       }
     }
   ]
