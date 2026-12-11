@@ -8,13 +8,13 @@
 Thursday, October 15, 2026
 
 <picture>
-  <img src="https://raw.githubusercontent.com/hesreallyhim/hesreallyhim/refs/heads/main/assets/board/006-25.svg" alt="Crossword board for Puzzle #6" width="480">
+  <img src="https://raw.githubusercontent.com/hesreallyhim/hesreallyhim/refs/heads/main/assets/board/006-26.svg" alt="Crossword board for Puzzle #6" width="480">
 </picture>
 
 <details>
 <summary>Text version of the board</summary>
 
-<table aria-label="Crossword board for Puzzle #6" data-crossword-grid="006" data-revision="25">
+<table aria-label="Crossword board for Puzzle #6" data-crossword-grid="006" data-revision="26">
   <tbody>
     <tr>
       <td data-kind="block" aria-label="block" align="center">&#x2B1B;</td>
@@ -40,7 +40,7 @@ Thursday, October 15, 2026
       <td data-kind="block" aria-label="block" align="center">&#x2B1B;</td>
       <td data-cell="r2c9" data-kind="letter" aria-label="cell 10" align="center"><sup>10</sup><br>N</td>
       <td data-cell="r2c10" data-kind="letter" aria-label="letter cell" align="center">O</td>
-      <td data-cell="r2c11" data-kind="letter" aria-label="letter cell" align="center"></td>
+      <td data-cell="r2c11" data-kind="letter" aria-label="letter cell" align="center">W</td>
     </tr>
     <tr>
       <td data-cell="r3c1" data-kind="letter" aria-label="cell 11" align="center"><sup>11</sup><br>R</td>
@@ -53,7 +53,7 @@ Thursday, October 15, 2026
       <td data-kind="block" aria-label="block" align="center">&#x2B1B;</td>
       <td data-cell="r3c9" data-kind="letter" aria-label="cell 12" align="center"><sup>12</sup><br>T</td>
       <td data-cell="r3c10" data-kind="letter" aria-label="letter cell" align="center">O</td>
-      <td data-cell="r3c11" data-kind="letter" aria-label="letter cell" align="center"></td>
+      <td data-cell="r3c11" data-kind="letter" aria-label="letter cell" align="center">E</td>
     </tr>
     <tr>
       <td data-cell="r4c1" data-kind="letter" aria-label="cell 13" align="center"><sup>13</sup><br>I</td>
@@ -166,5 +166,5 @@ Thursday, October 15, 2026
 
 | **Across** | **Down** |
 | --- | --- |
-| ~~1. Latte topper~~<br>~~5. Pub pour~~<br>~~8. Penny metal~~<br>[10. Deploy window for the brave](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=A10&title=10+Across+%E2%80%94+Deploy+window+for+the+brave)<br>~~11. Sub\_\_\_ (called code)~~<br>[12. Stubbing victim](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=A12&title=12+Across+%E2%80%94+Stubbing+victim)<br>~~13. Roadside lodging~~<br>~~14. Find needles in haystacks, Unix-style~~<br>~~16. Garden plot, or sleep spot~~<br>~~17. Ocean expanse~~<br>~~18. Middleman server~~<br>~~20. Small amount~~<br>~~21. Scalable image format~~<br>[24. Consensus algorithm, or river ride](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=A24&title=24+Across+%E2%80%94+Consensus+algorithm%2C+or+river+ride)<br>~~26. Draw, or neckwear~~<br>[27. Space's rival in a holy war](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=A27&title=27+Across+%E2%80%94+Space%27s+rival+in+a+holy+war)<br>~~28. npm's busiest verb~~<br>[32. Address that isn't postal](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=A32&title=32+Across+%E2%80%94+Address+that+isn%27t+postal)<br>~~33. Status page's bad day~~<br>~~34. Spelling contest~~<br>~~35. What TypeScript adds~~ | ~~1. 404's opposite state~~<br>~~2. Choose, with in or out~~<br>~~3. Contract between services, initially~~<br>~~4. Guys~~<br>~~5. Poker starter~~<br>~~6. For or while construct~~<br>[7. Female sheep](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=D7&title=7+Down+%E2%80%94+Female+sheep)<br>~~8. Ice cream holder~~<br>~~9. Now you have two problems~~<br>~~11. Gentle tease~~<br>~~15. Beam of light~~<br>~~17. Weep loudly~~<br>~~18. Format for documents that must not reflow~~<br>~~19. Proportion~~<br>~~21. Pre-production environment~~<br>~~22. Repulsive~~<br>~~23. Hair goo, or come together~~<br>[24. Like reproducible heisenbugs](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=D24&title=24+Down+%E2%80%94+Like+reproducible+heisenbugs)<br>[25. Capable](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=D25&title=25+Down+%E2%80%94+Capable)<br>[27. Bath holder](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=D27&title=27+Down+%E2%80%94+Bath+holder)<br>~~29. Bolt's partner~~<br>~~30. Pig's place~~<br>~~31. Light touch on a screen~~ |
+| ~~1. Latte topper~~<br>~~5. Pub pour~~<br>~~8. Penny metal~~<br>~~10. Deploy window for the brave~~<br>~~11. Sub\_\_\_ (called code)~~<br>~~12. Stubbing victim~~<br>~~13. Roadside lodging~~<br>~~14. Find needles in haystacks, Unix-style~~<br>~~16. Garden plot, or sleep spot~~<br>~~17. Ocean expanse~~<br>~~18. Middleman server~~<br>~~20. Small amount~~<br>~~21. Scalable image format~~<br>[24. Consensus algorithm, or river ride](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=A24&title=24+Across+%E2%80%94+Consensus+algorithm%2C+or+river+ride)<br>~~26. Draw, or neckwear~~<br>[27. Space's rival in a holy war](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=A27&title=27+Across+%E2%80%94+Space%27s+rival+in+a+holy+war)<br>~~28. npm's busiest verb~~<br>[32. Address that isn't postal](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=A32&title=32+Across+%E2%80%94+Address+that+isn%27t+postal)<br>~~33. Status page's bad day~~<br>~~34. Spelling contest~~<br>~~35. What TypeScript adds~~ | ~~1. 404's opposite state~~<br>~~2. Choose, with in or out~~<br>~~3. Contract between services, initially~~<br>~~4. Guys~~<br>~~5. Poker starter~~<br>~~6. For or while construct~~<br>~~7. Female sheep~~<br>~~8. Ice cream holder~~<br>~~9. Now you have two problems~~<br>~~11. Gentle tease~~<br>~~15. Beam of light~~<br>~~17. Weep loudly~~<br>~~18. Format for documents that must not reflow~~<br>~~19. Proportion~~<br>~~21. Pre-production environment~~<br>~~22. Repulsive~~<br>~~23. Hair goo, or come together~~<br>[24. Like reproducible heisenbugs](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=D24&title=24+Down+%E2%80%94+Like+reproducible+heisenbugs)<br>[25. Capable](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=D25&title=25+Down+%E2%80%94+Capable)<br>[27. Bath holder](https://github.com/hesreallyhim/hesreallyhim/issues/new?template=crossword-guess.yml&clue=D27&title=27+Down+%E2%80%94+Bath+holder)<br>~~29. Bolt's partner~~<br>~~30. Pig's place~~<br>~~31. Light touch on a screen~~ |
 <!-- crossword:end -->
