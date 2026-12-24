@@ -172,3 +172,11 @@ Thursday, October 15, 2026
 
 Stay tuned for the next edition.
 <!-- crossword:end -->
+
+<a href="https://github-readme-insight-terminal-asci.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-insight-terminal-asci.vercel.app/svg/git-log?user=hesreallyhim&amp;theme=editor&amp;scheme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-insight-terminal-asci.vercel.app/svg/git-log?user=hesreallyhim&amp;theme=editor&amp;scheme=light" />
+    <img alt="Recent commits" src="https://github-readme-insight-terminal-asci.vercel.app/svg/git-log?user=hesreallyhim&amp;theme=editor&amp;scheme=dark" />
+  </picture>
+</a>
